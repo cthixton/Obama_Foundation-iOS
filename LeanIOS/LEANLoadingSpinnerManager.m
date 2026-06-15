@@ -8,7 +8,7 @@
 
 #import "LEANLoadingSpinnerManager.h"
 #import "LEANAppDelegate.h"
-@import GoNativeCore;
+#import <GoNativeCore/GoNativeAppConfig.h>
 
 @interface LEANLoadingSpinnerManager()
 @property id<GNController> controller;

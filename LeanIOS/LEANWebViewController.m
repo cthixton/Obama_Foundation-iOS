@@ -46,7 +46,12 @@
 #import <AppTrackingTransparency/ATTrackingManager.h>
 #import "GNJSBridgeInterface.h"
 #import "GNLogManager.h"
-@import GoNativeCore;
+#import <GoNativeCore/GNBridge.h>
+#import <GoNativeCore/GoNativeAppConfig.h>
+#import <GoNativeCore/GNJSBridgeHandler.h>
+#import <GoNativeCore/GNListenerNames.h>
+#import <GoNativeCore/GNNotificationNames.h>
+#import <GoNativeCore/GNUtilities.h>
 
 #define OFFLINE_URL @"http://offline/"
 #define LOCAL_FILE_URL @"http://localFile/"
@@ -183,7 +188,7 @@ static NSInteger _currentWindows = 0;
     }
     
     self.hideWebviewAlpha = [appConfig.hideWebviewAlpha floatValue];
-    self.statusBarOverlay = NO;
+    self.statusBarOverlay = appConfig.iosEnableOverlayInStatusBar;
     self.savedScreenBrightness = -1;
     self.restoreBrightnessOnNavigation = NO;
     self.sidebarItemsEnabled = YES;
@@ -235,6 +240,13 @@ static NSInteger _currentWindows = 0;
     
     // hide ad banner view initially
     self.pluginViewTopWebviewBottomConstraint.active = NO;
+    
+    // Move bottom tab bar down when glass design is enabled
+    if ([LEANUtilities isGlassDesignEnabled]) {
+        self.tabBarBottomConstraint.active = NO;
+        self.tabBarBottomConstraint = [self.view.bottomAnchor constraintEqualToAnchor:self.tabBar.bottomAnchor];
+        self.tabBarBottomConstraint.active = YES;
+    }
     
     // hidden nav bar
     if (!appConfig.showNavigationBar && [self isRootWebView]) {
@@ -763,9 +775,10 @@ static NSInteger _currentWindows = 0;
 }
 
 - (void)applyStatusBarOverlay {
+    CGFloat statusBarHeight = [UIApplication sharedApplication].currentStatusBarFrame.size.height;
+    
     // Top guide is equal to super view (below top navbar)
     if ([LEANUtilities isGlassDesignEnabled]) {
-        CGFloat statusBarHeight = [UIApplication sharedApplication].currentStatusBarFrame.size.height;
         self.topGuideConstraint.constant = self.statusBarOverlay ? 0 : statusBarHeight;
         
         if (self.isShowingTopNavBar) {
@@ -776,9 +789,12 @@ static NSInteger _currentWindows = 0;
             self.wkWebview.scrollView.contentInset = UIEdgeInsetsMake(topInset, 0, 0, 0);
         }
     }
-    // Top guide is equal to safearea view (below top navbar)
     else {
-        self.topGuideConstraint.constant = self.statusBarOverlay ? 0 : self.view.safeAreaInsets.top;
+        CGFloat topInset = statusBarHeight;
+        if (self.isShowingTopNavBar) {
+            topInset += self.navigationController.navigationBar.frame.size.height;
+        }
+        self.topGuideConstraint.constant = self.statusBarOverlay ? 0 : topInset;
     }
 }
 
@@ -2773,9 +2789,6 @@ static NSInteger _currentWindows = 0;
     }
     
     [self applyStatusBarOverlay];
-    if (appConfig.iosEnableOverlayInStatusBar) {
-        [self updateStatusBarOverlay:appConfig.iosEnableOverlayInStatusBar];
-    }
     
     self.tabBar.barTintColor = [UIColor colorNamed:@"tabBarTintColor"];
 }

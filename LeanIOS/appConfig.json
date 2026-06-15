@@ -1,10 +1,10 @@
 {
   "general": {
-    "initialUrl": "https://www.obama.org",
-    "appName": "Obama Foundation",
+    "initialUrl": "https://obama.org",
+    "appName": "Obama",
     "userAgentAdd": "median",
-    "publicKey": "mbzwaay",
-    "deviceRegKey": "h3y254t5f5gbu0vdabce0h4drg",
+    "publicKey": "eekmyyo",
+    "deviceRegKey": "pqpzdv9xvfttrzaqk188mzhuhr",
     "forceUserAgent": "",
     "enableWindowOpen": true,
     "userAgentRegexes": [],
@@ -17,13 +17,13 @@
     },
     "nativeBridgeUrls": [],
     "languages": [],
+    "iosBundleId": "co.median.ios.eekmyyo",
+    "androidPackageName": "co.median.android.eekmyyo",
     "keepScreenOn": null,
     "iosUserAgentAdd": "median",
     "iosForceUserAgent": "",
     "androidUserAgentAdd": "median",
     "androidForceUserAgent": "",
-    "iosBundleId": "co.median.ios.mbzwaay",
-    "androidPackageName": "co.median.android.mbzwaay",
     "androidSigningKey": "release",
     "iosCustomHeaders": {},
     "androidCustomHeaders": {},
@@ -117,27 +117,32 @@
           "name": "default",
           "items": [
             {
-              "url": "https://www.obama.org/",
+              "url": "https://obama.org/",
               "label": "The obama foundation – home",
               "subLinks": []
             },
             {
-              "url": "https://www.obama.org/visit/",
+              "url": "https://obama.org/visit/",
               "label": "Visit",
               "subLinks": []
             },
             {
-              "url": "https://www.obama.org/programs/",
+              "url": "https://obama.org/whats-on/",
+              "label": "What's on",
+              "subLinks": []
+            },
+            {
+              "url": "https://obama.org/programs/",
               "label": "Programs",
               "subLinks": []
             },
             {
-              "url": "https://www.obama.org/stories/",
+              "url": "https://obama.org/stories/",
               "label": "Stories",
               "subLinks": []
             },
             {
-              "url": "https://www.obama.org/donate/",
+              "url": "https://obama.org/donate/",
               "label": "Support us",
               "subLinks": []
             }
@@ -229,7 +234,7 @@
     }
   },
   "styling": {
-    "icon": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
+    "icon": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
     "navigationTitleImage": false,
     "transitionInteractiveDelayMax": 0.2,
     "menuAnimationDuration": 0.15,
@@ -253,8 +258,8 @@
     "iosTabBarTintColorDark": "#000000",
     "iosTabBarInactiveColor": "#A1A1A1",
     "iosTabBarInactiveColorDark": "#818181",
-    "iosHeaderImage": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
-    "iosIcon": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
+    "iosHeaderImage": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
+    "iosIcon": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
     "iosTheme": "default",
     "showActionBar": false,
     "androidBackgroundColor": "#FFFFFF",
@@ -280,7 +285,7 @@
     "androidSystemNavBarColor": "#FFFFFF",
     "androidSystemNavBarColorDark": "#000000",
     "androidTheme": "auto",
-    "androidIcon": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
+    "androidIcon": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
     "androidHideTitleInActionBar": false,
     "androidPullToRefreshColor": "#1A100B",
     "androidPullToRefreshColorDark": "#FFFFFF",
@@ -305,10 +310,10 @@
       "ios": {
         "backgroundColor": "#FFFFFF",
         "backgroundColorDark": "#000000",
-        "centerImage": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
-        "centerImageDark": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
-        "backgroundImage": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772596_edf1egg5argxr_FFFFFF_1_2x2.png",
-        "backgroundImageDark": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772605_zr6u2ad4zr65m_000000_1_2x2.png",
+        "centerImage": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
+        "centerImageDark": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
+        "backgroundImage": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257542_vk9mz2k6efcx8_FFFFFF_1_2x2.png",
+        "backgroundImageDark": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257552_88v7nvznk2ugp_000000_1_2x2.png",
         "animated": false,
         "animationLoop": "once",
         "animation": null,
@@ -318,18 +323,18 @@
       },
       "android": {
         "launchImages": {
-          "xxxhdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772770_uc3gpd6n8njcg_720x720.png",
-          "xxhdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772759_nj4nd5j7cvyhc_540x540.png",
-          "xhdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772752_0040xyb4uxxyg_360x360.png",
-          "hdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772744_e651cjv986gvm_270x270.png",
-          "mdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772737_8ydnbz7kg7f1c_180x180.png"
+          "xxxhdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257721_rwymmqa4af9yj_720x720.png",
+          "xxhdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257706_aan3x4puy9rfg_540x540.png",
+          "xhdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257694_tvt9gw0kagerj_360x360.png",
+          "hdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257685_vgtzbg2teu9kw_270x270.png",
+          "mdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257676_9hatf50kacwra_180x180.png"
         },
         "launchImagesDark": {
-          "xxxhdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772890_tph7mwxfv989j_720x720.png",
-          "xxhdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772850_ann5y9m175tc8_540x540.png",
-          "xhdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772824_dbka5t7t306hc_360x360.png",
-          "hdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772797_1b5rrrcgdv9va_270x270.png",
-          "mdpi": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/1773080772781_4u1z8bqjx6fbp_180x180.png"
+          "xxxhdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257846_b6bzfmf63werm_720x720.png",
+          "xxhdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257808_pwqnw5tv4n6j0_540x540.png",
+          "xhdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257773_7czbxn055v4g6_360x360.png",
+          "hdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257761_jczd0qn1e1z10_270x270.png",
+          "mdpi": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/1781483257734_3vj8uvdhpy6ep_180x180.png"
         },
         "backgroundColor": "#FFFFFF",
         "backgroundColorDark": "#000000",
@@ -361,11 +366,11 @@
     "initialZoom": null,
     "pinchToZoom": null,
     "iosDynamicType": null,
-    "navigationTitleImageLocation": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
-    "navigationTitleImageLocationDark": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
-    "androidHeaderImage": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
-    "androidHeaderImageDark": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png",
-    "iosHeaderImageDark": "https://gonativeio.s3.amazonaws.com/app_files/mbzwaay/app_icon.png"
+    "navigationTitleImageLocation": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
+    "navigationTitleImageLocationDark": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
+    "androidHeaderImage": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
+    "androidHeaderImageDark": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png",
+    "iosHeaderImageDark": "https://gonativeio.s3.amazonaws.com/app_files/eekmyyo/app_icon.png"
   },
   "permissions": {
     "usesGeolocation": false,
@@ -374,6 +379,7 @@
     "enableWebRTCMicrophone": false,
     "iosLocationUsageDescription": "",
     "iosCameraUsageDescription": "",
+    "iosPhotoLibraryUsageDescription": "",
     "iosMicrophoneUsageDescription": "",
     "iOSATTUserTrackingDescription": "",
     "iOSRequestATTConsentOnLoad": false

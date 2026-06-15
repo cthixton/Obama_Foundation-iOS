@@ -9,7 +9,8 @@
 #import <UIKit/UIKit.h>
 #import "Reachability.h"
 #import "GNRegistrationManager.h"
-@import GoNativeCore;
+#import <GoNativeCore/GNBridge.h>
+#import <GoNativeCore/GoNativeAppConfig.h>
 
 @interface LEANAppDelegate : UIResponder <UIApplicationDelegate>
 

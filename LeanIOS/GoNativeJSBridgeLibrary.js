@@ -12,7 +12,7 @@ function addCommandCallback(command, params, persistCallback) {
         return new Promise(function(resolve, reject) {
             // declare a temporary function
             window[tempFunctionName] = function(data) {
-                if (typeof data?.error === 'string') {
+                if (data?.error) {
                     reject(data.error);
                 } else {
                     resolve(data);
@@ -143,7 +143,7 @@ median.webview = {
         return addCommandCallback("median://webview/getZoom");
     },
     setZoom: function (zoom) {
-        addCommand("median://webview/setZoom", { zoom });
+        return addCommandCallback("median://webview/setZoom", { zoom });
     }
 };
 

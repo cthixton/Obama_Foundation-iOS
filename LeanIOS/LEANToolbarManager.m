@@ -98,7 +98,18 @@
     }
     
     UIBarButtonItem *space = [[UIBarButtonItem alloc] initWithBarButtonSystemItem:UIBarButtonSystemItemFlexibleSpace target:nil action:nil];
+    UIBarButtonItem *fixed = [[UIBarButtonItem alloc] initWithBarButtonSystemItem:UIBarButtonSystemItemFixedSpace target:nil action:nil];
     toolbarItems = [NSMutableArray arrayWithObjects:self.backButton.item, space, self.refreshButton.item, space, self.forwardButton.item, nil];
+    
+    if ([LEANUtilities isGlassDesignEnabled]) {
+        if (!self.refreshButton.enabled) {
+            [toolbarItems replaceObjectAtIndex:2 withObject:fixed];
+        }
+        
+        if (!self.forwardButton.enabled) {
+            [toolbarItems replaceObjectAtIndex:4 withObject:fixed];
+        }
+    }
     
     [self.toolbar setItems:toolbarItems animated:YES];
 }
@@ -129,11 +140,12 @@
         [button setTitle:title forState:UIControlStateNormal];
         [[button titleLabel] setFont:[UIFont systemFontOfSize:18]];
         [button setTitleColor:[UIColor colorNamed:@"tintColor"] forState:UIControlStateNormal];
+        button.titleLabel.adjustsFontSizeToFitWidth = YES;
+        button.titleLabel.minimumScaleFactor = 0.7;
     }
     
     button.alpha = 0;
     button.enabled = NO;
-    button.frame = CGRectMake(0, 0, button.intrinsicContentSize.width + 2, 44);
     
     return [[UIBarButtonItem alloc] initWithCustomView:button];
 }

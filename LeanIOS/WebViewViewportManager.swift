@@ -20,6 +20,9 @@ import WebKit
         } else if url.path == "/setZoom" {
             if let zoom = query["zoom"] as? NSNumber {
                 setViewport(scale: zoom, width: nil, webView: webView)
+                completion(["success": true])
+            } else {
+                completion(["success": false, "error": "Invalid zoom value"])
             }
         }
     }
